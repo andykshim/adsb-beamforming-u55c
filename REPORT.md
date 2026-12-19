@@ -849,7 +849,7 @@ keeps the simple sum as the baseline, because that is what the card measures.
 
 ## Addendum 1. Aviation incidents, December 2024 – December 2026
 
-Compiled on 18 December 2026 from web sources: investigators' own documents where they could be read (NTSB, Kazakhstan's
+Compiled on 18–19 December 2026 from web sources: investigators' own documents where they could be read (NTSB, Kazakhstan's
 interim statement), otherwise major news outlets. Each entry links its sources. Most investigations are still open, and
 preliminary findings can change. Death tolls are as reported by the sources linked.
 
@@ -864,7 +864,7 @@ three. The end of the addendum says what they mean for this project.
 - **A1.2 Satellite navigation (GNSS) interference:** the medevac crash in New Mexico during military GPS jamming (May 2026),
   Azerbaijan Airlines 8243 (Dec 2024), and GNSS interference in Europe.
 - **A1.3 Air traffic control outages:** Newark approach control (Apr–May 2025), the shutdown flight cuts (Nov 2025), the
-  Northeast fiber cut (Sep 2026), and the nationwide ground stop (Nov 2026).
+  Northeast fiber cut (Sep 2026), the nationwide ground stop (Nov 2026), and the LAX radar outage (Dec 2026).
 - **A1.4 Other major accidents** of the period, in one table, from Jeju Air 2216 (Dec 2024) to the Amazon Air freighter at
   Miami (Sep 2026).
 - **A1.5** says what they mean for this project.
@@ -1002,6 +1002,12 @@ connection attempts and overloaded older routers, and that a second router in Am
 routers were part of the contractor's copper-to-fiber conversion. As of 17 November the root cause had not been determined
 ([Wikipedia](https://en.wikipedia.org/wiki/2026_FAA_nationwide_ground_stop),
 [CNN](https://www.cnn.com/2026/11/13/us/live-news/flights-ground-stop-faa)).
+
+**Los Angeles, 18 December 2026.** A partial radar outage made the FAA stop flights to LAX on Friday evening, from 6:11 to
+7:29 p.m. local time according to FAA advisories. The FAA said the equipment appeared to be working but was still being
+tested and that another ground stop was possible. Early reports did not say how many flights were affected
+([ABC7](https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/),
+[Reuters via U.S. News](https://www.usnews.com/news/top-news/articles/2026-12-18/faa-imposes-ground-stop-at-los-angeles-airport-over-radar-outage)).
 
 ### A1.4 Other major accidents
 
